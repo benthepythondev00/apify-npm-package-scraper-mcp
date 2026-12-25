@@ -1,0 +1,6 @@
+[mcp_servers.apify-npm-package-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-npm-package-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.apify-npm-package-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

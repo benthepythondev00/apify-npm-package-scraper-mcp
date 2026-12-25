@@ -1,0 +1,26 @@
+# npm Package Scraper MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for npm Package Scraper - Downloads & Dependencies on Apify. Searches the npm registry by query, keyword, maintainer, or popular ranking, or fetches exact package details with weekly and monthly downloads, dependencies, devDependencies, license, TypeScript type flags, maintainers, and npm quality scores in one synchronous call.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-npm-package-scraper-mcp/blob/main/README.md): Overview, tool catalog, client setup configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-npm-package-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-npm-package-scraper-mcp/blob/main/python/npm_package_scraper_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-npm-package-scraper-mcp/blob/main/examples/live-sample-packages.json): Verified live Apify dataset rows from build 1.0.12 runs QO8AdsMUtKCUQT2lU (details mode) and 9nCahb38fcLspYLOT (search mode).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-npm-package-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/npm-package-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-npm-package-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_npm_packages`: Search npm packages by query, keyword, maintainer, or popular mode with sort order and result cap (1 to 1,000).
+- `get_npm_package_details`: Fetch exact npm packages in details mode with weekly/monthly downloads, dependency lists, license, Node version, and TypeScript types flag.
+- `audit_npm_dependencies`: Audit a package list for license compliance, dependency count thresholds, TypeScript support, and single-maintainer bus-factor risk.
+- `summarize_npm_ecosystem`: Aggregate total weekly/monthly downloads, TypeScript coverage, license distribution, top keywords, top maintainers, and top packages.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/npm-package-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/npm-package-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~npm-package-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25

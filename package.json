@@ -1,0 +1,37 @@
+{
+  "name": "apify-npm-package-scraper-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT-licensed Node.js and Python MCP stdio wrapper for npm Package Scraper - Downloads & Dependencies on Apify.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "apify-npm-package-scraper-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "npm",
+    "npm-registry",
+    "npm-downloads",
+    "npm-scraper",
+    "dependency-audit",
+    "javascript",
+    "typescript",
+    "apify",
+    "claude",
+    "cursor"
+  ],
+  "author": "benthepythondev00",
+  "homepage": "https://apify.com/benthepythondev/npm-package-scraper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/apify-npm-package-scraper-mcp.git"
+  }
+}

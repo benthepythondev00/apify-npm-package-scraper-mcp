@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/npm-package-scraper",
+  "title": "npm Package Scraper - Downloads & Dependencies",
+  "description": "Search npm packages or fetch exact package details with weekly/monthly downloads, dependencies, licenses, and quality scores via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-npm-package-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/npm-package-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/npm-package-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
